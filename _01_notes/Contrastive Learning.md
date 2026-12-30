@@ -2,7 +2,7 @@
 # **Contrastive Learning**
 
 **Tags**:: #vision #learning
-**Links**:: [[Autoencoder]] · [[CLIP]] · [[DINO]] · [[Manifold Hypothesis]] · [[Entropy]] · [[FSL]] · [[ImageNet]]
+**Links**:: [[Autoencoder]] · [[CLIP]] · [[DINO]] · [[Manifold Hypothesis]] · [[Entropy]] · [[FSL]] · [[ImageNet]] · [[RAG]]
 
 
 **Contrastive learning** is a self-supervised learning (SSL) paradigm that learns representations by pulling together embeddings of semantically similar (positive) pairs and pushing apart dissimilar (negative) pairs — without requiring human labels.
@@ -102,5 +102,6 @@ By the **data processing inequality**, $I(Z_1; Z_2) \le I(X_1; X_2)$ — so the 
 ---
 - **SimCLR v2**: semi-supervised learning with larger models + knowledge distillation from fine-tuned models to smaller student networks
 - **[[CLIP]]**: contrastive learning between image–text pairs, enabling zero-shot transfer
+- **[[RAG#Dense Retrieval (Matching Meaning)|Dense Passage Retrieval]]**: contrastive learning between questions and passages; the retriever behind [[RAG]]
 - **[[DINO]]**: self-distillation with no labels; connects to contrastive learning via the centering mechanism
 - **Masked Autoencoders (MAE)**: generative alternative — predict masked patches instead of contrasting views

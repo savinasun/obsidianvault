@@ -2,7 +2,7 @@
 # **Group Relative Policy Optimization (GRPO)**
 
 **Tags**:: #rl #llm
-**Links**:: [[Policy Gradient Methods]] · [[PPO]] · [[DPO]] · [[RLHF]] · [[KL Divergence]] · [[CoT Prompting]] · [[LLMs]]
+**Links**:: [[Policy Gradient Methods]] · [[PPO]] · [[DPO]] · [[RLHF]] · [[KL Divergence]] · [[CoT Prompting]] · [[LLMs]] · [[RAG]]
 
 **Group Relative Policy Optimization (GRPO)** is a PPO variant that drops the learned critic: for each prompt it samples a group of $G$ responses and uses the group's own reward statistics as the baseline, so a response's advantage is how much better it scored than its siblings ([Shao et al., 2024](https://arxiv.org/abs/2402.03300), DeepSeekMath). Read against the REINFORCE sections of [[Policy Gradient Methods]], it is [[Policy Gradient Methods#Reinforce with Baseline Algorithm|REINFORCE with a baseline]] whose baseline is the group-mean reward (additionally divided by the group std), wrapped in PPO's clipped ratio and an explicit KL term to a reference model. DeepSeekMath introduced it for math RL — DeepSeekMath-RL 7B improves GSM8K from 82.9% to 88.2% and MATH from 46.8% to 51.7% over its SFT starting point — and [DeepSeek-AI, 2025](https://arxiv.org/abs/2501.12948) adopted it to train DeepSeek-R1-Zero and DeepSeek-R1, using rule-based, verifiable rewards on reasoning tasks (see [[CoT Prompting]]); it has since become a common base for open reasoning-RL recipes (see [[#Known Issues and Extensions]]).
 

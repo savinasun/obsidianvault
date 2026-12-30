@@ -2,7 +2,7 @@
 # **Large Language Models**
 
 **Tags**:: #llm #architecture
-**Links**:: [[Transformer]] · [[Attention]] · [[RoPE]] · [[RMSNorm]] · [[LLaMA]] · [[MoE]] · [[Scaling Laws]] · [[Optimization Algorithms]]
+**Links**:: [[Transformer]] · [[Attention]] · [[RoPE]] · [[RMSNorm]] · [[LLaMA]] · [[MoE]] · [[Scaling Laws]] · [[Optimization Algorithms]] · [[RAG]]
 
 
 **Architecture Variations**

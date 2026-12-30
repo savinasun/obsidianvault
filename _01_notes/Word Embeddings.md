@@ -2,7 +2,7 @@
 # **Word Embeddings**
 
 **Tags**:: #learning
-**Links**:: [[BPE]] · [[LLMs]] · [[Transformer]] · [[Contrastive Learning]] · [[RNN]]
+**Links**:: [[BPE]] · [[LLMs]] · [[Transformer]] · [[Contrastive Learning]] · [[RNN]] · [[RAG]]
 
 
 **Word embeddings** map discrete tokens to dense real-valued vectors in a continuous space where semantic relationships are captured by geometric proximity. They are the foundation of modern NLP — replacing one-hot encodings with representations that encode meaning.
@@ -98,6 +98,8 @@ Word2Vec/GloVe produce **static** embeddings — the word "bank" has the same ve
 - **GPT** (2018) — Transformer decoder; left-to-right contextualization
 
 Modern [[LLMs]] use **learned token embeddings** inside the model rather than pre-computed static embeddings, so the embedding itself is trained end-to-end with the full model. The embedding layer is effectively a lookup table mapping token IDs to $d_\text{model}$-dimensional vectors.
+
+**Passage embeddings** apply the same idea to whole passages: one vector per passage, used to search by meaning in [[RAG]].
 
 ## Comparison
 ---

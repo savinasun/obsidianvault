@@ -2,7 +2,7 @@
 # **Chain-Of-Thought Prompting**
 
 **Tags**:: #llm
-**Links**:: [[FSL]] · [[LLMs]] · [[Scaling Laws]] · [[GRPO]]
+**Links**:: [[FSL]] · [[LLMs]] · [[Scaling Laws]] · [[GRPO]] · [[RAG]]
 
 
 CoT Prompting = [[FSL|Few-Shot Learning]] + Reasoning
@@ -76,6 +76,8 @@ Modern reasoning models like OpenAI o1 and DeepSeek-R1 internalize CoT by traini
 - **o1**: uses RL over verifiable tasks (math, code) to learn to think before answering
 
 This represents a shift from CoT as an inference-time trick to CoT as a **trained behavior** — the model learns *when* to think deeply and *how* to structure its reasoning.
+
+The same training can teach a model when to search: Search-R1 ([Jin et al., 2025](https://arxiv.org/abs/2503.09516)) mixes reasoning steps with search calls (see [[RAG#Advanced RAG Patterns|agentic RAG]]).
 
 ## Limitations
 ---
