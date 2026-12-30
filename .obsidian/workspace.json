@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_01_notes/Robot Control.md",
+                "file": "_01_notes/RAG.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Robot Control"
+              "title": "RAG"
             }
           }
         ]
@@ -222,8 +222,8 @@
   },
   "active": "d4f9504ce3db86b5",
   "lastOpenFiles": [
-    "_00_maps_of_contents/dl_moc.md",
     "_01_notes/Robot Control.md",
+    "_00_maps_of_contents/dl_moc.md",
     "_01_notes/Robot Kinematics.md",
     "_01_notes/Camera Calibration.md",
     "_01_notes/Pinhole and Perspective Projection.md",
